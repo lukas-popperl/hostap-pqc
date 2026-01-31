@@ -484,7 +484,7 @@ static int eap_peer_tls_reassemble_fragment(struct eap_ssl_data *data,
 		return -1;
 	}
 
-	if (tls_in_len + in_len > 65536) {
+	if (tls_in_len + in_len > 65536*100) {
 		/*
 		 * Limit length to avoid rogue servers from causing large
 		 * memory allocations.

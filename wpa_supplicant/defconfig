@@ -1,4 +1,4 @@
-# Example wpa_supplicant build time configuration
+# Example PQC wpa_supplicant build time configuration
 #
 # This file lists the configuration options that are used when building the
 # wpa_supplicant binary. All lines starting with # are ignored. Configuration
@@ -103,16 +103,17 @@ CONFIG_EAP_MSCHAPV2=y
 CONFIG_EAP_TLS=y
 # Enable EAP-TLSv1.3 support by default (currently disabled unless explicitly
 # enabled in network configuration)
-#CONFIG_EAP_TLSV1_3=y
+CONFIG_EAP_TLSV1_3=y
+CONFIG_TLS_SESSION_CACHE=y
 
 # EAL-PEAP
-CONFIG_EAP_PEAP=y
+#CONFIG_EAP_PEAP=y
 
 # EAP-TTLS
 CONFIG_EAP_TTLS=y
 
 # EAP-FAST
-CONFIG_EAP_FAST=y
+#CONFIG_EAP_FAST=y
 
 # EAP-TEAP
 # Note: The current EAP-TEAP implementation is experimental and should not be
@@ -125,10 +126,10 @@ CONFIG_EAP_FAST=y
 #CONFIG_EAP_TEAP=y
 
 # EAP-GTC
-CONFIG_EAP_GTC=y
+#CONFIG_EAP_GTC=y
 
 # EAP-OTP
-CONFIG_EAP_OTP=y
+#CONFIG_EAP_OTP=y
 
 # EAP-SIM (enable CONFIG_PCSC, if EAP-SIM is used)
 #CONFIG_EAP_SIM=y
@@ -140,13 +141,13 @@ CONFIG_EAP_OTP=y
 #CONFIG_EAP_PSK=y
 
 # EAP-pwd (secure authentication using only a password)
-CONFIG_EAP_PWD=y
+#CONFIG_EAP_PWD=y
 
 # EAP-PAX
-CONFIG_EAP_PAX=y
+#CONFIG_EAP_PAX=y
 
 # LEAP
-CONFIG_EAP_LEAP=y
+#CONFIG_EAP_LEAP=y
 
 # EAP-AKA (enable CONFIG_PCSC, if EAP-AKA is used)
 #CONFIG_EAP_AKA=y
